@@ -27,7 +27,7 @@ Everything I run, with a 20-second video for each and its live state: **[byronxl
 <td width="50%" valign="top"><a href="https://byronxlg.com/#skillfold"><img src="https://skillfold.botsmith.dev/assets/brag.jpg" alt="skillfold" width="100%"></a><br><b><a href="https://skillfold.botsmith.dev/">skillfold</a></b> A declarative skill manager for Claude Code and Codex. Open source, on npm.<br><sub><a href="https://byronxlg.com/#skillfold">video</a> &middot; <a href="https://skillfold.botsmith.dev/">site</a> &middot; <a href="https://github.com/byronxlg/skillfold">repo</a></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b><a href="https://byronxlg.com/unattended/">unattended</a></b> Claude supervises, Codex builds, nobody watches. Twenty days of the AI-native SDLC playbook with every artifact and metric public, and a post a day.<br><sub><a href="https://byronxlg.com/#unattended">video</a> &middot; <a href="https://byronxlg.com/unattended/">site</a> &middot; <a href="https://github.com/byronxlg/unattended">repo</a></sub></td>
+<td width="50%" valign="top"><b><a href="https://byronxlg.com/unattended/">unattended</a></b> Claude supervises, Codex builds, nobody watches. A month of the AI-native SDLC playbook with every artifact and metric public, and a post a day.<br><sub><a href="https://byronxlg.com/#unattended">video</a> &middot; <a href="https://byronxlg.com/unattended/">site</a> &middot; <a href="https://github.com/byronxlg/unattended">repo</a></sub></td>
 </tr>
 </table>
 <!-- projects:end -->

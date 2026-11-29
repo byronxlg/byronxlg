@@ -2,7 +2,7 @@
 
 AI engineer based in Auckland, New Zealand. I build agent pipelines, data platforms, and the occasional terminal app.
 
-Everything I run, in one place: **[byronxlg.com](https://byronxlg.com/)**. Notes: [blog.byronxlg.com](https://blog.byronxlg.com/). Studio: [botsmith.dev](https://botsmith.dev/).
+Everything I run, in one place: **[byronxlg.com](https://byronxlg.com/)**. Studio: [botsmith.dev](https://botsmith.dev/).
 
 ## What I work with
 

@@ -3,7 +3,7 @@ project: byronxlg
 tier: 3
 owner: byron
 lifecycle: production
-reviewed: 2026-12-19
+reviewed: 2026-12-20
 ---
 
 # byronxlg runbook
@@ -50,6 +50,7 @@ check`) is the only watcher; what it looks at is in [health-check.md](health-che
 | [health-check.md](health-check.md) | How to tell it's working |
 | [diagnose.md](diagnose.md) | How to find what's wrong |
 | [escalation.md](escalation.md) | Who to tell |
+| [loops.md](loops.md) | How far an agent may go here |
 
 ## Schedules
 

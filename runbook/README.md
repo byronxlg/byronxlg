@@ -3,7 +3,7 @@ project: byronxlg
 tier: 3
 owner: byron
 lifecycle: production
-reviewed: 2026-09-22
+reviewed: 2026-12-19
 ---
 
 # byronxlg runbook
@@ -30,8 +30,8 @@ every live project with a `page:` block (except this one) appears, with a poster
 
 | Indicator | Target | Window | Measured by |
 | --- | --- | --- | --- |
-| The block matches the registry | every weekly review | 7 days | `bin/fleet page /tmp/p` in management, `diff <(sed -n '/projects:start/,/projects:end/p' README.md) ...` or just read both |
-| Poster images load (camo proxies them; a 404 shows a broken image) | every weekly review | 7 days | open the profile; `curl -I` each `img src` |
+| The block matches the registry | every weekly review | 7 days | H3 in [health-check.md](health-check.md) |
+| Poster images load (camo proxies them; a 404 shows a broken image) | every weekly review | 7 days | H4 in [health-check.md](health-check.md) |
 
 Recovery targets (from `projects.yaml`): detect 7 d, restore 14 d. RPO n/a; the block is
 regenerated from the registry and nothing is stored here.
@@ -39,7 +39,7 @@ regenerated from the registry and nothing is stored here.
 ## Who is watching
 
 Nothing off-host, by design for tier 3. The weekly fleet review in `management` (`bin/fleet
-check`) is the only watcher.
+check`) is the only watcher; what it looks at is in [health-check.md](health-check.md).
 
 ## Files
 
@@ -47,10 +47,9 @@ check`) is the only watcher.
 | --- | --- |
 | [change.md](change.md) | How to make a change |
 | [deploy.md](deploy.md) | How to release it |
+| [health-check.md](health-check.md) | How to tell it's working |
+| [diagnose.md](diagnose.md) | How to find what's wrong |
 | [escalation.md](escalation.md) | Who to tell |
-
-Tier 3 does not carry `health-check.md` or `diagnose.md`; the objectives table above is the
-whole health check, and rollback is in `deploy.md`.
 
 ## Schedules
 

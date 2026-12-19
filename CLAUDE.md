@@ -12,4 +12,6 @@ Operational docs live in `runbook/`:
 - [runbook/README.md](runbook/README.md): what this is, what "live" means, who renders it.
 - [runbook/change.md](runbook/change.md): how to make a change, what is risky to change.
 - [runbook/deploy.md](runbook/deploy.md): how a change reaches the profile, rollback.
+- [runbook/health-check.md](runbook/health-check.md): how to tell it's working.
+- [runbook/diagnose.md](runbook/diagnose.md): how to find what's wrong.
 - [runbook/escalation.md](runbook/escalation.md): who to tell.

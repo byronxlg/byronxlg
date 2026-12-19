@@ -43,9 +43,14 @@ check`) is the only watcher.
 
 ## Files
 
-| Question | File |
+| File | |
 | --- | --- |
-| How does a change land, how do I roll back? | [updates.md](updates.md) |
+| [change.md](change.md) | How to make a change |
+| [deploy.md](deploy.md) | How to release it |
+| [escalation.md](escalation.md) | Who to tell |
+
+Tier 3 does not carry `health-check.md` or `diagnose.md`; the objectives table above is the
+whole health check, and rollback is in `deploy.md`.
 
 ## Schedules
 

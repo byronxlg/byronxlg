@@ -5,7 +5,7 @@ deploy_path: push-to-main
 rollback_minutes: 5
 ---
 
-# Updates
+# How to release it
 
 `main` is production: GitHub renders the profile from the README on the default branch, so a
 merge is a deploy and there is nothing to build or restart.
@@ -31,12 +31,3 @@ Preview without pushing: `bin/fleet page /tmp/p` writes `profile-block.md` next 
 `git revert <sha> && git push` on `main`, or restore an older `README.md`. The next tick
 re-renders the block from the registry; if the revert was of a block change, fix the registry
 first or the tick puts it back.
-
-## Risky changes
-
-- Removing a marker line: the renderer skips the file (logs "markers missing") and the block
-  goes stale silently. Keep both markers.
-- An untracked file in `~/repos/byronxlg`: never committed (the renderer adds only `README.md`),
-  but keep the checkout on `main` and clean so the push is a fast-forward.
-- The block's poster URLs point at each project's site or at byronxlg.com `assets/<name>/`;
-  a project that loses its video shows text only, not a broken image.

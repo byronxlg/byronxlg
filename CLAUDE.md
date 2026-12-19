@@ -10,4 +10,6 @@ the registry instead. Everything above the markers is hand-written and changes t
 Operational docs live in `runbook/`:
 
 - [runbook/README.md](runbook/README.md): what this is, what "live" means, who renders it.
-- [runbook/updates.md](runbook/updates.md): how a change lands, rollback, risky changes.
+- [runbook/change.md](runbook/change.md): how to make a change, what is risky to change.
+- [runbook/deploy.md](runbook/deploy.md): how a change reaches the profile, rollback.
+- [runbook/escalation.md](runbook/escalation.md): who to tell.
